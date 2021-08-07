@@ -1,4 +1,4 @@
-Thanks to Stack Overflow, annually they conducts a massive survey of developers on their site, covering many kinds of information like programming languages, salary, developer jobs and various other information.
+Thanks to Stack Overflow, annually they conduct a massive survey of developers on their site, covering many kinds of information like programming languages, salary, developer jobs and various other information.
 I found the survey data containing such interesting information about:
 - Want to Work with Language: which languages have you done extensive development work in over the past year, and which do you want to work in over the next year?
 - Have Worked with Language: which languages have you done extensive development work in over the past year, and which do you want to work in over the next year?
