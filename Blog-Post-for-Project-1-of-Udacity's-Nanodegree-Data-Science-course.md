@@ -2,6 +2,7 @@ Thanks to Stack Overflow, annually they conduct a massive survey of developers o
 I found the survey data containing such interesting information about:
 - Want to Work with Language: The developers answer the survey question “which languages have you done extensive development work in over the past year, and which do you want to work in over the next year?”
 - Have Worked with Language: The developers answer the survey question “which languages have you done extensive development work in over the past year, and which do you want to work in over the next year?”
+
 From what I've learnt from the lessons Data Science Process and Communicating to Stake Holders I would like to apply on the 2017 Stack Overflow survey data to answer the following questions:
 - What programing language was most popular?
 - Who had the higher salary btw the developers with and without the most popular language? Can the most popular language helped the developers get higher salary?
